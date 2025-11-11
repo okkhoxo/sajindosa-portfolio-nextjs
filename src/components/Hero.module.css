@@ -1,0 +1,108 @@
+.hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f8f5f0 0%, #e8e3db 100%);
+  overflow: hidden;
+}
+
+.content {
+  text-align: center;
+  z-index: 2;
+}
+
+.text {
+  animation: fadeInUp 1s ease-out;
+}
+
+.subtitle {
+  font-size: 0.875rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--secondary-color);
+  margin-bottom: 1.5rem;
+  font-family: 'Playfair Display', serif;
+}
+
+.title {
+  font-size: 4.5rem;
+  font-weight: 500;
+  color: var(--primary-color);
+  line-height: 1.2;
+  margin-bottom: 2rem;
+  letter-spacing: -0.02em;
+}
+
+.divider {
+  width: 60px;
+  height: 2px;
+  background-color: var(--accent-color);
+  margin: 0 auto 2rem;
+}
+
+.description {
+  font-size: 1.25rem;
+  color: var(--text-color);
+  font-weight: 300;
+  line-height: 1.8;
+}
+
+.scrollIndicator {
+  position: absolute;
+  bottom: 3rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  color: var(--secondary-color);
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.scrollLine {
+  width: 1px;
+  height: 40px;
+  background-color: var(--secondary-color);
+  animation: scrollAnimation 2s ease-in-out infinite;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scrollAnimation {
+  0%, 100% {
+    transform: scaleY(0.5);
+    opacity: 0.3;
+  }
+  50% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 2.5rem;
+  }
+
+  .subtitle {
+    font-size: 0.75rem;
+  }
+
+  .description {
+    font-size: 1rem;
+  }
+}

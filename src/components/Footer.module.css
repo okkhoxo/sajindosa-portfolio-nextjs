@@ -1,0 +1,35 @@
+.footer {
+  padding: 3rem 0;
+  background-color: var(--primary-color);
+  color: var(--white);
+}
+
+.content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.text {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.adminLink {
+  font-size: 0.875rem;
+  color: var(--accent-color);
+  transition: color 0.3s;
+  text-decoration: underline;
+}
+
+.adminLink:hover {
+  color: var(--white);
+}
+
+@media (max-width: 768px) {
+  .content {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+}

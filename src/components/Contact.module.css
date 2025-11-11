@@ -1,0 +1,82 @@
+.contact {
+  padding: 8rem 0;
+  background-color: var(--white);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.subtitle {
+  font-size: 0.875rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--secondary-color);
+  font-family: 'Playfair Display', serif;
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: 500;
+  color: var(--primary-color);
+  margin: 1rem 0;
+}
+
+.divider {
+  width: 60px;
+  height: 2px;
+  background-color: var(--accent-color);
+  margin: 1.5rem auto 0;
+}
+
+.content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid rgba(139, 115, 85, 0.2);
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.label {
+  font-size: 0.875rem;
+  color: var(--secondary-color);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.value {
+  font-size: 1.25rem;
+  color: var(--primary-color);
+  font-weight: 400;
+  transition: color 0.3s;
+}
+
+.value:hover {
+  color: var(--accent-color);
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 2rem;
+  }
+
+  .value {
+    font-size: 1.1rem;
+  }
+}
